@@ -1,1 +1,1 @@
-CTO @ Ffern
+CTO @ [Ffern](https://ffern.co)
